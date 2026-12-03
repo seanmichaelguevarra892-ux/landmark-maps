@@ -1,0 +1,186 @@
+/* IN-APP DIRECTIONS */
+.selected-place-panel {
+    max-height: calc(100% - 90px);
+    overflow-y: auto;
+}
+
+.route-section {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.route-section h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+.route-modes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+
+.route-mode {
+    padding: 8px 4px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.route-mode.selected {
+    border-color: #176b50;
+    background: #e8f4ef;
+    color: #176b50;
+    font-weight: 600;
+}
+
+.route-mode:disabled,
+.route-section .directions-button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.route-start {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 10px;
+}
+
+.route-start label {
+    font-size: 11px;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.route-start select {
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: white;
+    font-size: 13px;
+}
+
+.route-error {
+    color: #b91c1c !important;
+    font-size: 12px !important;
+    margin: 10px 0 0 !important;
+}
+
+.route-notice {
+    color: #92400e !important;
+    font-size: 12px !important;
+    margin: 10px 0 0 !important;
+}
+
+.route-summary {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 9px;
+    background: #f1f8f5;
+}
+
+.route-summary-main {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.route-summary-main strong {
+    font-size: 20px;
+    color: #176b50;
+}
+
+.route-summary-main span {
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.route-summary small {
+    display: block;
+    margin-top: 2px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.route-links {
+    display: flex;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.route-link {
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #1a73e8;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.route-link:hover {
+    text-decoration: underline;
+}
+
+.route-steps {
+    margin: 10px 0 0;
+    padding-left: 20px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #374151;
+}
+
+.route-steps li {
+    margin-bottom: 6px;
+}
+
+.route-steps li span {
+    color: #6b7280;
+}
+
+.route-external {
+    width: 100%;
+    margin-top: 10px;
+    padding: 9px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.dark-theme .route-section {
+    border-top-color: #374151;
+}
+
+.dark-theme .route-mode,
+.dark-theme .route-start select,
+.dark-theme .route-external {
+    background: #1f2937;
+    border-color: #4b5563;
+    color: #e5e7eb;
+}
+
+.dark-theme .route-mode.selected {
+    background: #123b2e;
+    border-color: #34d399;
+    color: #6ee7b7;
+}
+
+.dark-theme .route-summary {
+    background: #16251f;
+}
+
+.dark-theme .route-summary-main strong {
+    color: #6ee7b7;
+}
+
+.dark-theme .route-summary-main span,
+.dark-theme .route-steps,
+.dark-theme .route-summary small {
+    color: #d1d5db;
+}

@@ -1,0 +1,63 @@
+/* FINAL POLISH — RESPONSIVE LAYOUT + ACCESSIBILITY */
+
+/* The destination panel always sits above the map legend */
+.selected-place-panel {
+    z-index: 1100;
+}
+
+/* Clear keyboard focus outline (Tab key navigation) */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+    outline: 3px solid #1a73e8;
+    outline-offset: 2px;
+}
+
+/* Tablets: hide the legend while a destination panel is open so they never overlap */
+@media (max-width: 900px) {
+    .map-area:has(.selected-place-panel) .map-legend {
+        display: none;
+    }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    .map-legend {
+        width: auto;
+        left: 8px;
+        bottom: 24px;
+        padding: 8px 10px;
+        gap: 4px;
+    }
+
+    .map-legend h4 {
+        font-size: 12px;
+    }
+
+    .legend-item {
+        font-size: 11px;
+    }
+
+    /* Destination panel becomes a bottom sheet (keeps the map credit visible) */
+    .selected-place-panel {
+        top: auto;
+        right: 8px;
+        bottom: 24px;
+        left: 8px;
+        width: auto;
+        max-width: none;
+        max-height: 62%;
+        padding: 16px;
+    }
+}
+
+/* Respect "reduce motion" settings */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,14 @@
+Put your exported database in this folder as:  database/schema.sql
+
+How to export it from HeidiSQL:
+ 1. Connect to MySQL (XAMPP) and select the  landmark_db  database.
+ 2. Tools -> Export database as SQL.
+ 3. Tick every table (tourist_spots, barangays, ...).
+ 4. Database(s): Create     Table(s): Create     Data: Insert
+ 5. Output: Single .sql file  ->  save it as  schema.sql  inside this folder.
+ 6. Delete this .txt file afterwards.
+
+How to import it (new computer):
+ 1. Start MySQL in XAMPP.
+ 2. Create an empty database named  landmark_db.
+ 3. Import  schema.sql  into it (HeidiSQL: File -> Run SQL file, or phpMyAdmin: Import).
